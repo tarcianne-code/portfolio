@@ -1,3 +1,2 @@
 # Portfólio pessoal
-
-Em construção...
+ Finalizado de 2026.
