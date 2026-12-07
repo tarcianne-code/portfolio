@@ -233,3 +233,15 @@ h2 { font-size: clamp(2rem, 4vw, 3.7rem); line-height: 1; letter-spacing: -.055e
     object-position: 50% 16%;
   }
 }
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  padding-bottom: .75rem;
+}
+
+.project-links a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
